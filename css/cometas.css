@@ -1,0 +1,60 @@
+/******************************************************************************/
+/* C O M E T A S
+/******************************************************************************/
+.cometa1 {
+  float:left;
+  width: 1px;
+  height: 1px;
+  background: #fff;
+  margin-top:20px;
+}
+.cometa2 {
+  float:left;
+  width: 1px;
+  height: 1px;
+  background: #fff;
+  margin-top:198px;
+}
+.cometa3 {
+  float:left;
+  width: 1px;
+  height: 1px;
+  background: #fff;
+  margin-top:208px;
+}
+/******************************************************************************/
+@import url(http://fonts.googLeapis.com/css?family=Miniver);
+
+@-ms-keyframes latido1{
+    0%{-ms-transform: scale(.5,.5) rotate(0deg);}
+    100%{-ms-transform: scale(1,1) rotate(0deg);}
+}
+@-moz-keyframes latido1{
+    0%{-moz-transform: scale(.5,.5) rotate(0deg);}
+    100%{-moz-transform: scale(1,1) rotate(0deg);}
+}
+@-o-keyframes latido1{
+    0%{-o-transform: scale(.5,.5) rotate(0deg);}
+    100%{-o-transform: scale(1,1) rotate(0deg);}
+}
+@-webkit-keyframes latido1{
+    0%{-o-transform: scale(.5,.5) rotate(0deg);}
+    100%{-o-transform: scale(1,1) rotate(0deg);}
+}
+@keyframes latido1{
+    0%{transform: scale(.5,.5) rotate(0deg);}
+    100%{transform: scale(1,1) rotate(0deg);}
+}
+
+.cometa1,.cometa2,.cometa3 {
+    -ms-animation: latido1 .2s infinite .2s alternate ease;
+    -ms-animation play-state:running;
+    -moz-animation: latido1 .2s infinite .2s alternate ease;
+    -moz-animation play-state:running;
+    -o-animation: latido1 .2s infinite .2s alternate ease;
+    -o-animation play-state:running;
+    -webkit-animation: latido1 .2s infinite .2s alternate ease;
+    -webkit-animation play-state:running;
+    animation: latido1 .2s infinite .2s alternate ease;
+    animation play-state:running;
+}

@@ -1,0 +1,22 @@
+/******************************************************************************/
+/* Widget relojsf2. */
+/******************************************************************************/
+.relojsf2 {
+	float: left;
+	width: 225px;
+	height: 15px;
+	margin-top: 20px;
+	margin-left: 40px;
+}
+
+/******************************************************************************/
+/* Widget relojciudadsf.  "SanFrancisco =>", "horas,minutos,segundos,ampm"*/
+/******************************************************************************/
+
+p{
+	display: inline-block;
+	font-family: "Helvetica", sans-serif;
+	color:rgba(255, 255, 255, .9);
+	/*color: rgba(2,73,99,1);*/
+	font-size: 12px;
+}

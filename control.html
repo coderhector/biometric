@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="shortcut icon" href="./img/mate.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/inicio.css" />
+    <link rel="stylesheet" href="css/cuadroizq.css" />
+    <link rel="stylesheet" href="css/thermostat.css" />
+    <link rel="stylesheet" href="css/cuadrocen.css" />
+    <link rel="stylesheet" href="css/cuadroder.css" />
+    <link rel="stylesheet" href="css/ampliarfoto.css" />
+    <!--<link rel="stylesheet" href="css/cometas.css" />-->
+    <link rel="stylesheet" href="css/widgets.css" />
+    <link rel="stylesheet" href="css/relojsf.css" />
+    <link rel="stylesheet" href="css/relojmexico.css" />
+    <link rel="stylesheet" href="css/relojmoscu.css" />
+    <title>biometric</title>
+  </head>
+
+
+  <body onload="setup();">
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html"><span class="icon-home" id="index">h o m e</span></a></li>
+          <!--<li><a href="log.html"><span class="icon-home" id="log">L o g i n g</span></a></li>-->
+          <!--<li><a href="control.html"><span class="icon-windows8" id="control"></span></a></li>-->
+          </a></li>
+        </ul>
+      </nav>
+    </header>
+<!-- CAPA PRINCIPAL DE 1200 X 600 ****************************************** -->
+    <div class="base">
+      <div class="reticula20x20-hor">
+        <div class="reticula20x20-ver">
+          <div class="reticula80x80-hor">
+            <div class="reticula80x80-ver">
+              <div class="cuadro3x3">
+                <div class="cuadro1x1"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+<!-- *********************************************************************** -->
+      <div class="capa-izq">
+        <ul>
+          <li>
+            <div class="izq">
+              <div class="cuad-izq1"><div class="cuad-izq-dedo1">03</div></div>
+              <div class="cuad-izq2"><div class="cuad-izq-dedo2">02</div></div>
+              <div class="cuad-izq3"><div class="cuad-izq-dedo3">01</div></div>
+              <div class="cuad-izq4"><div class="cuad-izq-dedo4">04</div></div>
+              <div class="cuad-izq5"><div class="cuad-izq-dedo5">05</div></div>
+              <div class="cuad-izq6"><div class="cuad-izq-dedo6">06</div></div>
+              <div class="cuad-izq7">
+                  <!--<div class="progress-bar" style="--width: 10" data-label="Loading..."></div>-->
+                <div class="progress-bar-cuad-izq7-horizontal1" style="--width: 0"></div>
+                <div class="progress-bar-cuad-izq7-horizontal2" style="--width: 0"></div>
+                <div class="progress-bar-cuad-izq7-horizontal3" style="--width: 0"></div>
+                <div class="progress-bar-cuad-izq7-horizontal4" style="--width: 0"></div>
+                <div class="progress-bar-cuad-izq7-horizontal5" style="--width: 0"></div>
+                <!-- *********************************************************************** -->
+                <!--<h1>Thermostat</h1>-->
+                <!--Current Temperature:-->
+                <!--<meter id="temperature" min="0" max="100" value="15"></meter>-->
+                <!--<span id="tempLabel">15</span>&deg;C-->
+                <!--<span id="tempLabel">15</span>% Datos-->
+                <!--<br>-->
+                <!--Desired Temperature:-->
+                <!--<input type="range" id="setPoint" min="0" max="100" step="0.1" value="15">-->
+                <!--<span id="setPointLabel">15</span>&deg;C-->
+                <!--<span id="setPointLabel">15</span>% Datos-->
+                <!--<br>-->
+                <!--System Status:-->
+                <!--<span id="statusLabel">off</span>-->
+                <!--<span id="statusLabel"></span>-->
+                <!-- *********************************************************************** -->
+
+                <div class="cuad-izq7-txt1">LOADING SCAN RESULTS</div>
+                <div class="cuad-izq7-txt2">SCANNING COMPLETE!</div>
+                <div class="cuad-izq7-txt3">FEATURES LOCATED!</div>
+                <div class="cuad-izq7-txt4">HANDPRINT MATCH</div>
+                <div class="cuad-izq7-txt5">ERROR THRESHOLD</div>
+                <div class="cuad-izq7-txt6">LOGIN SUCCESSFUL!</div>
+                <div class="cuad-izq7-txt7">100.00 %</div>
+                <div class="cuad-izq7-txt8">63.50 %</div>
+                <div class="cuad-izq7-txt9">55.45 %</div>
+                <div class="cuad-izq7-txt10">2.30 %</div>
+                <div class="cuad-izq7-txt11">90.00 %</div
+              </div>
+
+
+            </div>
+            <!------------------------------------------------------------->
+            <!--reloj San Francisco---------------------------------------->
+            <div class="relojsf2">
+              <div class="relojSF">
+                <p>SanFrancisco ::</p>
+                <p id="horasSF" class="horasSF"></p>
+                <p>:</p>
+                <p id="minutosSF" class="minutosSF"></p>
+                <p>:</p>
+                <p id="segundosSF" class="segundosSF"></p>
+                <p>:</p>
+                <p id="ampmSF" class="ampmSF"></p>
+                <!--<div class="caja-segundos">
+              </div>-->
+            </div>
+          </div>
+          <!------------------------------------------------------------->
+          </li>
+        </ul>
+      </div>
+
+<!-- *********************************************************************** -->
+      <div class="capa-centro">
+        <ul>
+          <li>
+            <div class="centro">
+              <div class="cuad-centro1"></div>
+              <div class="cuad-centro2"></div>
+              <div class="cuad-centro3"></div>
+              <div class="cuad-centro4"></div>
+              <div class="security">SECURITY</div>
+              <div class="eagle"></div>
+              <div class="cuad-largo-arriba">
+                <div class="place-your-hand"></div>
+                <!--<div class="place-your-hand">PLACE YOUR HAND IN THE FIELD BELOW TO IDENTIFY YOURSELF</div>-->
+                <marquee width="100%" scrolldelay="1"><div class="cometa1"></div></marquee>
+                <marquee width="100%" scrolldelay="180"><div class="cometa2"></div></marquee>
+                <marquee width="100%" scrolldelay="50"><div class="cometa3"></div></marquee>
+
+              </div>
+              <div class="cuad-largo-abajo">PLACE YOUR HAND IN THE FIELD BELOW TO IDENTIFY</div>
+              <div class="place-your-hand-abajo"></div>
+              <div class="cuad-escala-izq-vertical">
+                <div class="izq-vertical"></div>
+                <div class="izq-horizontal-1"></div>
+                <div class="izq-horizontal-2"></div>
+                <div class="izq-horizontal-3"></div>
+                <div class="izq-horizontal-4"></div>
+                <div class="izq-horizontal-5"></div>
+                <div class="izq-horizontal-6"></div>
+                <div class="izq-horizontal-7"></div>
+                <div class="izq-horizontal-8"></div>
+                <div class="izq-horizontal-9"></div>
+                <div class="izq-horizontal-10"></div>
+              </div>
+              <div class="cuad-escala-der-vertical">
+                <div class="der-vertical"></div>
+                <div class="der-horizontal-1"></div>
+                <div class="der-horizontal-2"></div>
+                <div class="der-horizontal-3"></div>
+                <div class="der-horizontal-4"></div>
+                <div class="der-horizontal-5"></div>
+                <div class="der-horizontal-6"></div>
+                <div class="der-horizontal-7"></div>
+                <div class="der-horizontal-8"></div>
+                <div class="der-horizontal-9"></div>
+                <div class="der-horizontal-10"></div>
+              </div>
+
+              <!--reloj México---------------------------------------->
+              <div class="relojmexico2">
+                <div class="relojMex">
+                  <p>México ::</p>
+                  <p id="horasMex" class="horasMex"></p>
+                  <p>:</p>
+                  <p id="minutosMex" class="minutosMex"></p>
+                  <p>:</p>
+                  <p id="segundosMex" class="segundosMex"></p>
+                  <p>:</p>
+                  <p id="ampmMex" class="ampmMex"></p>
+                  <!--<div class="caja-segundos">
+                </div>-->
+                </div>
+              </div>
+              <!------------------------------------------------------------->
+
+
+            </div>
+          </li>
+        </ul>
+      </div>
+
+
+<!-- *********************************************************************** -->
+      <div class="capa-der">
+        <ul>
+          <li>
+            <div class="der">
+              <div class="cuad-der1">
+                <!--***********************************************************-->
+                <!-- FORMULARIO DE ACCESO -->
+                <!--<div class="modelo-caja">
+                  <form action="">
+                    <input type="text" name="modelo" id="modelo" size=10 placeholder="modelo" required />
+                  </form>
+                </div>
+                <button id="boton">PRECIO NETO:</button>
+                <div class="final" id="final"></div>-->
+
+
+
+              <!--***********************************************************-->
+
+
+                <!--***********************************************************-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <!--***********************************************************-->
+              </div>
+
+              <div class="cuad-der2">
+                <div class="progress-bar-cuad-der2-horizontal1"></div>
+                <div class="progress-bar-cuad-der2-horizontal2"></div>
+                <div class="progress-bar-cuad-der2-horizontal3"></div>
+                <div class="progress-bar-cuad-der2-horizontal4"></div>
+                <div class="progress-bar-cuad-der2-horizontal5"></div>
+              </div>
+
+              <div class="cuad-der3">
+                <!--<button id="boton" class="boton fa fa-video-camera"></button>-->
+                <!--<video id="video" class="video" width="720" height="480" autoplay></video>-->
+                <video id="video" class="videoCAM" autoplay></video>
+              </div>
+
+              <div class="cuad-der4">
+                <div class="plantillaCAM">
+                  <input type="button" id="boton" class="boton">
+                  <div class="txt-watch-camera">CAM</div>
+                  </input>
+                </div>
+              </div>
+
+
+
+
+
+
+              <!--reloj Moscu---------------------------------------->
+              <div class="relojmoscu2">
+                <div class="relojMos">
+                  <p>Moscu ::</p>
+                  <p id="horasMos" class="horasMos"></p>
+                  <p>:</p>
+                  <p id="minutosMos" class="minutosMos"></p>
+                  <p>:</p>
+                  <p id="segundosMos" class="segundosMos"></p>
+                  <p>:</p>
+                  <p id="ampmMos" class="ampmMos"></p>
+                  <!--<div class="caja-segundos">
+                </div>-->
+                </div>
+              </div>
+              <!------------------------------------------------------------->
+            </div>
+
+
+
+          </li>
+        </ul>
+      </div>
+      <!-- *********************************************************************** -->
+      <div class="widget-sup">
+        <div class="widget-sup-cuadro1"></div>
+        <div class="widget-sup-cuadro2"></div>
+        <div class="widget-sup-cuadro3"></div>
+        <div class="widget-sup-cuadro4"></div>
+        <div class="widget-sup-cuadro5"></div>
+      </div>
+      <div class="widget-inf">
+        <div class="widget-inf-cuadro1"></div>
+        <div class="widget-inf-cuadro2"></div>
+        <div class="widget-inf-cuadro3"></div>
+        <div class="widget-inf-cuadro4"></div>
+        <div class="widget-inf-cuadro5"></div>
+      </div>
+      <div class="widget-izq">
+        <div class="widget-izq-cuadro1"></div>
+        <div class="widget-izq-cuadro2"></div>
+        <div class="widget-izq-cuadro3"></div>
+        <div class="widget-izq-cuadro4"></div>
+        <div class="widget-izq-cuadro5"></div>
+      </div>
+      <div class="widget-der">
+        <div class="widget-der-cuadro1"></div>
+        <div class="widget-der-cuadro2"></div>
+        <div class="widget-der-cuadro3"></div>
+        <div class="widget-der-cuadro4"></div>
+        <div class="widget-der-cuadro5"></div>
+      </div>
+
+     <!-- Reloj San Francisco ------------------------------------------------->
+     <!--<div class="relojsf">
+       <div class="fecha">
+         <p id="diaSemana" class="diaSemana"></p>
+         <p id="dia" class="dia"></p>
+         <p>de </p>
+         <p id="mes" class="mes"></p>
+         <p>del </p>
+         <p id="year" class="year"></p>
+       </div>
+     </div>-->
+
+
+
+     <!------------------------------------------------------------------------>
+     <!-- Reloj México -------------------------------------------------------->
+     <!--<div class="relojmexico">
+       <div class="fecha">
+         <p id="diaSemana" class="diaSemana"></p>
+         <p id="dia" class="dia"></p>
+         <p>de </p>
+         <p id="mes" class="mes"></p>
+         <p>del </p>
+         <p id="year" class="year"></p>
+       </div>
+     </div>
+
+
+    <div class="relojmexico2">
+      <div class="relojciudadmexico">
+        <p>MEXICO =></p>
+      </div>
+      <div class="reloj">
+        <p id="horas" class="horas"></p>
+        <p>:</p>
+        <p id="minutos" class="minutos"></p>
+        <p>:</p>
+        <p id="segundos" class="segundos"></p>
+        <p>:</p>
+        <p id="ampm" class="ampm"></p>-->
+        <!--<div class="caja-segundos">
+      </div>-->
+      <!--</div>
+    </div>-->
+     <!------------------------------------------------------------------------>
+     <!-- Reloj Moscu --------------------------------------------------------->
+     <!--<div class="relojmoscu">
+       <div class="fecha">
+         <p id="diaSemana" class="diaSemana"></p>
+         <p id="dia" class="dia"></p>
+         <p>de </p>
+         <p id="mes" class="mes"></p>
+         <p>del </p>
+         <p id="year" class="year"></p>
+       </div>
+     </div>
+
+
+    <div class="relojmoscu2">
+      <div class="relojciudadmoscu">
+        <p>MOSCU =></p>
+      </div>
+      <div class="reloj">
+        <p id="horas" class="horas"></p>
+        <p>:</p>
+        <p id="minutos" class="minutos"></p>
+        <p>:</p>
+        <p id="segundos" class="segundos"></p>
+        <p>:</p>
+        <p id="ampm" class="ampm"></p>-->
+        <!--<div class="caja-segundos">
+      </div>-->
+      <!--</div>
+    </div>-->
+     <!------------------------------------------------------------------------>
+     <!--***********************************************************-->
+     <div class="foto-texto">
+       <div class="foto-texto-cabezal">
+         <!-- TEXTO DEL RECUADRO DE DATOS DE LA PERSONA -->
+
+         <!--***********************************************************-->
+         <!--<div class="txt-cabezal" id="txt-cabezal">Welcome</div>
+         <div class="sale" id="sale"></div>-->
+       </div>
+       <!--<div class="foto-texto-nombre">
+         <div class="nombre-cabezal">Nombre:</div>
+       </div>
+       <div class="foto-texto-edad">
+         <div class="edad-cabezal">Edad:</div>
+       </div>
+       <div class="foto-texto-genero">
+         <div class="genero-cabezal">Genero:</div>
+       </div>
+       <div class="foto-texto-empleado">
+         <div class="empleado-cabezal">Empleado:</div>
+       </div>
+       <div class="foto-texto-estatus">
+         <div class="estatus-cabezal">Status:</div>
+       </div>
+       <div class="foto-texto-accesoNivel">
+         <div class="accesoNivel-cabezal">Acceso Nivel:</div>
+       </div>
+       <div class="foto-texto-misionComplateda">
+         <div class="misionCompletada-cabezal">Mision Completada:</div>
+       </div>
+       <div class="foto-texto-especialista">
+         <div class="especialista-cabezal">Especialista:</div>
+       </div>
+       <div class="foto-texto-combatSkills">
+         <div class="combatSkills-cabezal">Combat Skills:</div>
+       </div>
+       <div class="foto-texto-armas">
+         <div class="armas-cabezal">Armas:</div>
+       </div>
+       <div class="foto-texto-undercover">
+         <div class="undercover-cabezal">Undercover:</div>
+       </div>
+       <div class="foto-texto-efectividad">
+         <div class="efectividad-cabezal">Efectividad:</div>
+       </div>-->
+     </div>
+     <!--***********************************************************-->
+     <!-- FOTO DE LA PERSONA -->
+     <div class="foto">
+         <figure class='foto-imagen'>
+           <!--  AMPLIAR FOTO  -->
+           <!--<img id="thumb" class="thumb" src="http://lorempixel.com/400/400/" width="400" alt="">-->
+           <img id="imagen" class="imagen" src="./img/coderhector.jpg" alt="">
+           <img id="thumb" class="thumb" src="./img/plantillaCAM2.png" alt="">
+           <form action="">
+             <input type="button" value="EXPAND PHOTO" onclick="zoom();" class="ampliar">
+           </form>
+         </figure>
+
+     </div>
+     <!--***********************************************************-->
+     <!--***********************************************************-->
+     <!--***********************************************************-->
+     <!--Formulario Acceso-->
+     <!--<form name="miFormulario" action="javascript:acceso()">
+       <input type=text name="usuario" id="usuario" size=15 placeholder="usuario" required>
+       <input type=password name="password" size=15 placeholder="password" required>
+
+
+       <input type=submit name="botonEnviar" value="Eviar">
+       <input type=reset name="botonLimpiar" value="Limpiar">
+     </form>-->
+     <!--***********************************************************-->
+
+    <!------------------------------------------------------------------------->
+  </div><!--de la capa prncipal-->
+    <!------------------------------------------------------------------------->
+
+    <script src="js/ampliarfoto.js"></script>
+    <script src="js/progressbar.js"></script>
+    <!--<script src="js/thermostat.js"></script>-->
+    <script src="js/relojsf.js"></script>
+    <!--<script src="js/relojmexico.js"></script>-->
+    <!--<script src="js/relojmoscu.js"></script>-->
+    <!--<script src="js/biometrico.js"></script>-->
+    <!--<script src="js/acceso.js"></script>-->
+    <script src="js/datos.js"></script>
+    <script src="js/control.js"></script>
+
+
+  </body>
+</html>

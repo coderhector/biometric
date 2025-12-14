@@ -1,0 +1,249 @@
+/******************************************************************************/
+/* Diseño cuadro DERECHO
+/******************************************************************************/
+.cuad-der1 {
+  float:left;
+  width: 240px;
+  height: 160px;
+  background:rgba(25, 24, 25, .8);
+  border: 1px solid #676567;
+  margin-left: 15px;
+  margin-top:15px;
+}
+/*
+.foto {
+  float:left;
+  width: 90px;
+  height: 151px;
+  background:rgba(25, 24, 25, .8);
+  border: 1px solid #676567;
+  margin-left: 3px;
+  margin-top:3px;
+}
+*/
+.foto-texto {
+  float:left;
+  width: 132px;
+  height: 160px;
+  /*background:rgba(25, 24, 25, .8);*/
+  /*border: 1px solid #676567;*/
+  margin-left: 10px;
+  margin-top:-1px;
+}
+.foto-texto-cabezal {
+  float:left;
+  width: 132px;
+  height: 14px;
+  /*background:rgba(25, 24, 25, .8);*/
+  /*border: 1px solid #676567;*/
+  margin-left: -1px;
+  margin-top:0px;
+}
+.foto-texto-nombre,
+.foto-texto-edad,
+.foto-texto-genero,
+.foto-texto-empeado,
+.foto-texto-estatus,
+.foto-texto-accesoNivel,
+.foto-texto-misionComplateda,
+.foto-texto-especialista,
+.foto-texto-combatSkills,
+.foto-texto-armas,
+.foto-texto-undercover,
+.foto-texto-efectividad {
+  float:left;
+  width: 132px;
+  height: 13px;
+  /*background:rgba(25, 24, 25, .8);*/
+  /*border: 1px solid #676567;*/
+  margin-left: -1px;
+  margin-top:-1px;
+}
+
+/******************************************************************************/
+/* TEXTOS DE FOTO
+/******************************************************************************/
+.txt-cabezal {
+  font-size:11px;
+  color: #fff;
+}
+/******************************************************************************/
+.sale {
+  font-size:11px;
+  color: #fff;
+}
+/******************************************************************************/
+.nombre-cabezal,
+.edad-cabezal,
+.genero-cabezal,
+.empleado-cabezal,
+.estatus-cabezal,
+.accesoNivel-cabezal,
+.misionCompletada-cabezal,
+.especialista-cabezal,
+.combatSkills-cabezal,
+.armas-cabezal,
+.undercover-cabezal,
+.efectividad-cabezal{
+  font-size:10px;
+  color: #fff;
+  /*font-weight: lighter;*/
+}
+
+/******************************************************************************/
+/* PICTURE
+/******************************************************************************/
+/*
+.imagen {
+  float:left;
+  width: 88px;
+  /*height: 123px;*/
+  /*background:rgba(25, 24, 25, .8);
+  border: 1px solid #676567;*/
+  /*margin-left: 0px;
+  margin-top:0px;
+}
+*/
+.cuad-der2 {
+  float:left;
+  width: 240px;
+  height: 90px;
+  background:rgba(25, 24, 25, .8);
+  border: 1px solid #676567;
+  margin-left: 15px;
+  margin-top:9px;
+}
+/******************************************************************************/
+.progress-bar-cuad-der2-horizontal1 {
+  position: relative;
+  width: 180px;
+  height: 10px;
+  /*background-color: #111;
+  background-color: #676567;*/
+  background:rgba(0, 0, 0, .8);
+  border: 2px solid #676567;
+  /*border-radius: 1.5em;*/
+  /*color: white;*/
+  margin-left: 3px;
+  margin-top: 7px;
+}
+
+.progress-bar-cuad-der2-horizontal1::before {
+  content: attr(data-label);
+  display: flex;
+  align-items: center;
+  position: absolute;
+  /*left: .5em;
+  top: .5em;
+  bottom: .5em;*/
+  left: 2px;
+  top: 2px;
+  bottom: 2px;
+  width: calc(var(--width, 0 ) * 1%);
+  /*min-width: 2rem;*/
+  min-width: 1px;
+  /*max-width: calc(100% - 1em);*/
+  max-width: calc(100% - 4px);
+  background-color: #62cbff;
+  /*border-radius: 1em;*/
+  /*padding: 1em;*/
+  padding: 1px;
+}
+.progress-bar-cuad-der2-horizontal2,
+.progress-bar-cuad-der2-horizontal3,
+.progress-bar-cuad-der2-horizontal4,
+.progress-bar-cuad-der2-horizontal5 {
+  position: relative;
+  width: 180px;
+  height: 10px;
+  /*background-color: #111;
+  background-color: #676567;*/
+  background:rgba(0, 0, 0, .8);
+  border: 2px solid #676567;
+  /*border-radius: 1.5em;*/
+  /*color: white;*/
+  margin-left: 3px;
+  margin-top: 6px;
+}
+
+.progress-bar-cuad-der2-horizontal2::before,
+.progress-bar-cuad-der2-horizontal3::before,
+.progress-bar-cuad-der2-horizontal4::before,
+.progress-bar-cuad-der2-horizontal5::before {
+  content: attr(data-label);
+  display: flex;
+  align-items: center;
+  position: absolute;
+  /*left: .5em;
+  top: .5em;
+  bottom: .5em;*/
+  left: 2px;
+  top: 2px;
+  bottom: 2px;
+  width: calc(var(--width, 0 ) * 1%);
+  /*min-width: 2rem;*/
+  min-width: 1px;
+  /*max-width: calc(100% - 1em);*/
+  max-width: calc(100% - 4px);
+  background-color: #62cbff;
+  /*border-radius: 1em;*/
+  /*padding: 1em;*/
+  padding: 1px;
+}
+
+
+
+.cuad-der3 {
+  float:left;
+  width: 302px;
+  height: 220px;
+  background:rgba(25, 24, 25, .5);
+  border: 1px solid #676567;
+  margin-left: 15px;
+  margin-top:18px;
+}
+
+.videoCAM {
+  float:left;
+  width: 300px;
+  height: 207px;
+  margin-left: 0px;
+  margin-top: 5px;
+	/*margin: 2rem 0;
+	width: 100%;
+	max-width: 720px;*/
+}
+.plantillaCAM {
+  float:left;
+  width: 302px;
+  height: 227px;
+  background-image:url(../img/plantillaCAM.png);
+  margin-left: 15px;
+  margin-top: -227px;
+	/*margin: 2rem 0;
+	width: 100%;
+	max-width: 720px;*/
+}
+.boton {
+  float:left;
+  width: 20px;
+  height: 20px;
+  /*background:rgba(103, 101, 103, .5);*/
+  background:rgba(255, 0, 0, .3);
+  margin-left: 20px;
+  margin-top: 23px;
+  /*margin: 2rem 0;
+  width: 100%;
+  max-width: 720px;*/
+}
+.boton:hover {
+  background:rgba(2, 73, 99, .5);
+}
+
+.txt-watch-camera {
+  float: left;
+  font-size: 12px;
+  color: #fff;
+  margin-left: 6px;
+  margin-top: 26px;
+}

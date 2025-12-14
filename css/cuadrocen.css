@@ -1,0 +1,174 @@
+/******************************************************************************/
+/* Diseño cuadro CENTRO
+/******************************************************************************/
+.capa-centro{
+  float: left;
+  width: 500px;
+  height: 521px;
+  background:rgba(0, 0, 0, .1);
+  border: 1px solid #024963;
+  box-shadow:
+  5px 5px 5px rgba(2,73,99,.3),
+  5px -5px 5px rgba(2,73,99,.3),
+  -5px 5px 5px rgba(2,73,99,.3),
+  -5px -5px 5px rgba(2,73,99,.3);
+  margin-left: 0px;
+  margin-top: 40px;
+}
+.cuad-centro1 {
+  float:left;
+  width: 10px;
+  height: 10px;
+  background:rgba(65, 65, 65, .5);
+  border: 1px solid #024963;
+  margin-left: -1px;
+  margin-top: 18px;
+}
+.cuad-centro2 {
+  float:right;
+  width: 10px;
+  height: 10px;
+  background:rgba(65, 65, 65, .5);
+  border: 1px solid #024963;
+  margin-right: -1px;
+  margin-top: 18px;
+}
+.cuad-centro3 {
+  float:left;
+  width: 10px;
+  height: 10px;
+  background:rgba(65, 65, 65, .5);
+  border: 1px solid #024963;
+  margin-left: -10px;
+  margin-top: 529px;
+}
+.cuad-centro4 {
+  float:right;
+  width: 10px;
+  height: 10px;
+  background:rgba(65, 65, 65, .5);
+  border: 1px solid #024963;
+  margin-right: -10px;
+  margin-top: 529px;
+}
+
+.security {
+  font-size: 16px;
+  color:#fff;
+  letter-spacing: 16px;
+  margin-left: 152px;
+  margin-top: -19px;
+}
+.eagle {
+  float:left;
+  width: 181px;
+  height:50px;
+  background-image:url(../img/eagle.jpg);
+  box-shadow:
+    10px 10px 10px rgba(2,73,99,.3),
+    10px -10px 10px rgba(2,73,99,.3),
+    -10px 10px 10px rgba(2,73,99,.3),
+    -10px -10px 10px rgba(2,73,99,.3);
+  /*border: 1px solid #fff;*/
+  margin-left: 150px;
+  margin-top: 5px;
+}
+.cuad-largo-arriba {
+  float:left;
+  width: 380px;
+  height: 15px;
+  background:rgba(0, 0, 0, .1);
+  border: 1px solid #676567;
+  margin-left: 59px;
+  margin-top: 8px;
+}
+.place-your-hand {
+  font-size: 9px;
+  color:#fff;
+  text-align: center;
+  /*margin-left: 10px;*/
+  margin-top: 1px;
+}
+.cuad-largo-abajo {
+  float:left;
+  width: 380px;
+  height: 15px;
+  font-size: 9px;
+  color:#fff;
+  text-align: center;
+  background:rgba(0, 0, 0, .1);
+  border: 1px solid #676567;
+  margin-left: 60px;
+  margin-top: 424px;
+}
+.place-your-hand-abajo {
+
+}
+/* Diseño de escalas IZQUIERDA    *********************************************/
+.cuad-escala-izq-vertical {
+  float:left;
+  width: 7px;
+  height: 400px;
+  /*background:rgba(255, 255, 255, .8);*/
+  /*border: 1px solid #f0e5e5;*/
+  margin-left: -437px;
+  margin-top: 10px;
+}
+/* PUNTUACION IZQ  ************************************************************/
+.izq-horizontal-1,
+.izq-horizontal-2,
+.izq-horizontal-3,
+.izq-horizontal-4,
+.izq-horizontal-5,
+.izq-horizontal-6,
+.izq-horizontal-7,
+.izq-horizontal-8,
+.izq-horizontal-9,
+.izq-horizontal-10 {
+  float:left;
+  width: 7px;
+  height: 41px;
+  background-image:url(../img/p2-IZQ.png);
+  /*border: 1px solid #f0e5e5;*/
+  margin-left: 0px;
+  margin-top: 0px;
+}
+
+/* Diseño de escalas DERECHA    *********************************************/
+.cuad-escala-der-vertical {
+  float:right;
+  width: 7px;
+  height: 400px;
+  /*background:rgba(255, 255, 255, .8);*/
+  /*border: 1px solid #f0e5e5;*/
+  margin-right: 3px;
+  margin-top: 10px;
+}
+/* PUNTUACION DER  ************************************************************/
+.der-horizontal-1,
+.der-horizontal-2,
+.der-horizontal-3,
+.der-horizontal-4,
+.der-horizontal-5,
+.der-horizontal-6,
+.der-horizontal-7,
+.der-horizontal-8,
+.der-horizontal-9,
+.der-horizontal-10 {
+  float:right;
+  width: 7px;
+  height: 41px;
+  background-image:url(../img/p2-DER.png);
+  /*border: 1px solid #f0e5e5;*/
+  margin-right: 0px;
+  margin-top: 0px;
+}
+.capa-der{
+  float: right;
+  width: 350px;
+  height: 521px;
+  background:rgba(0, 0, 0, .1);
+  /*border: 1px solid #ee1414;*/
+  margin-right: 0px;
+  margin-top: 40px;
+}

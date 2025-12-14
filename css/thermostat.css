@@ -1,0 +1,24 @@
+body {
+	/*background: #2e3f88;*/
+	/*color: #ededed;*/
+	color: rgba(255, 255, 255, 0.5);
+	font-size: 10px;
+	/*font-family: "Helvetica", sans-serif;*/
+	/*font-weight: lighter;*/
+	letter-spacing: 1.5px;/*espacio entre letras*/
+}
+
+#temperature {
+	width:156px;
+	height: 6px;
+	background: rgba(2,73,99,0.5);
+	border: 1px solid #1939e3;
+}
+
+#temperature {
+	float: left;
+	margin-top: -8px;
+	margin-left: 10px;
+}
+#setPoint {
+}
